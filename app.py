@@ -133,10 +133,15 @@ def delete_student(students):
 
     for student in students:
         if student["id"] == sid:
-            students.remove(student)
-            save_students(students)
-            print("Student deleted successfully.")
-            return
+            confirm = input("Are you sure you want to delete? (y/n): ")
+
+            if confirm.lower() == "y":
+                students.remove(student)
+                save_students(students)
+                print("Student deleted successfully.")
+            else:
+                print("Deletion cancelled.")
+                return
 
     print("Student not found.")
 
