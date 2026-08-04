@@ -78,6 +78,7 @@ def view_students(students):
             student["age"],
             student["department"]
         ))
+    print("\nTotal Students:", len(students))
 
 
 def search_student(students):
