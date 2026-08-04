@@ -1,0 +1,11 @@
+101,John Smith,20,Computer Science
+102,Emma Johnson,19,Information Technology
+103,Michael Brown,21,Electronics
+104,Sophia Davis,20,Mechanical
+105,William Wilson,22,Civil
+106,Olivia Taylor,19,Artificial Intelligence
+107,James Anderson,21,Software Engineering
+108,Isabella Thomas,20,Data Science
+109,Benjamin Jackson,22,Cyber Security
+110,Mia White,19,Electrical
+24MIS0223,Ganeshraj.R,18,SCORE
