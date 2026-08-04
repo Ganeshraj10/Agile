@@ -97,6 +97,24 @@ def search_student(students):
 
     print("Student not found.")
 
+def search_by_name(students):
+
+    name = input("\nEnter Student Name: ").lower()
+
+    found = False
+
+    for student in students:
+        if student["name"].lower() == name:
+            print("\nStudent Found")
+            print("---------------------")
+            print("ID         :", student["id"])
+            print("Name       :", student["name"])
+            print("Age        :", student["age"])
+            print("Department :", student["department"])
+            found = True
+
+    if not found:
+        print("Student not found.")
 
 def update_student(students):
 
@@ -161,9 +179,10 @@ def main():
         print("1. Add Student")
         print("2. View Students")
         print("3. Search Student")
-        print("4. Update Student")
-        print("5. Delete Student")
-        print("6. Exit")
+        print("4. Search by Name")
+        print("5. Update Student")
+        print("6. Delete Student")
+        print("7. Exit")
 
         choice = input("\nEnter your choice: ")
 
@@ -177,15 +196,17 @@ def main():
             search_student(students)
 
         elif choice == "4":
-            update_student(students)
+            search_by_name(students)
 
         elif choice == "5":
-            delete_student(students)
+            update_student(students)
 
         elif choice == "6":
+            delete_student(students)
+
+        elif choice == "7":
             print("\nThank you for using the system.")
             break
-
         else:
             print("Invalid choice. Try again.")
 
