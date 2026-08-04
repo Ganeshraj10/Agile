@@ -65,7 +65,7 @@ def view_students(students):
     if not students:
         print("\nNo student records found.")
         return
-
+    students.sort(key=lambda x: x["id"])
     print("\n-------------------------------")
     print("{:<10} {:<20} {:<8} {:<15}".format(
         "ID", "Name", "Age", "Department"))
